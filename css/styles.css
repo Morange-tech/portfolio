@@ -1623,6 +1623,7 @@ textarea {
 /* Contact Form */
 .contact-form-wrapper {
     position: relative;
+    min-height: 380px;   /* EMPÊCHE le conteneur de s'écraser à 0 quand le formulaire disparaît */
 }
 
 .contact-form {
@@ -1733,12 +1734,14 @@ textarea {
     width: 100%;
     height: 100%;
     background: var(--bg-secondary);
+    border: 1px solid var(--border-color); /* Délimitation propre */
     border-radius: var(--radius-xl);
     flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding: var(--spacing-2xl);
+    padding: var(--spacing-lg) var(--spacing-md);
+    z-index: 10; /* Reste bien au-dessus sans conflit */
 }
 
 .form-success.show {
@@ -1747,16 +1750,16 @@ textarea {
 }
 
 .success-icon {
-    width: 80px;
-    height: 80px;
+    width: 65px;
+    height: 65px;
     display: flex;
     align-items: center;
     justify-content: center;
     background: linear-gradient(135deg, #3D5A45, #2E4635);
     border-radius: var(--radius-full);
     color: white;
-    font-size: var(--fs-3xl);
-    margin-bottom: var(--spacing-lg);
+    font-size: var(--fs-2xl);
+    margin-bottom: var(--spacing-md);
 }
 
 .form-success h3 {
