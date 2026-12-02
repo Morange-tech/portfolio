@@ -26,21 +26,29 @@
 :root {
     /* Colors - Light Theme */
     /* Editorial Studio palette */
-    --primary-color: #A84623;   /* terracotta, AA-safe on paper for text and white-on-fill */
+    --primary-color: #A84623;
+    /* terracotta, AA-safe on paper for text and white-on-fill */
     --primary-dark: #8F3A1B;
-    --primary-light: #C85A32;   /* Burnt Terracotta: hovers, highlights */
-    --secondary-color: #3D5A45; /* Olive Bark */
+    --primary-light: #C85A32;
+    /* Burnt Terracotta: hovers, highlights */
+    --secondary-color: #3D5A45;
+    /* Olive Bark */
     --accent-color: #C85A32;
-    
-    --bg-primary: #F6F1EA;      /* Warm Oat */
-    --bg-secondary: #EFE7DC;    /* Sandstone */
+
+    --bg-primary: #F6F1EA;
+    /* Warm Oat */
+    --bg-secondary: #EFE7DC;
+    /* Sandstone */
     --bg-tertiary: #EFE7DC;
-    
-    --text-primary: #1F1A17;    /* Rich Espresso */
-    --text-secondary: #5C534E;  /* Warm Charcoal */
+
+    --text-primary: #1F1A17;
+    /* Rich Espresso */
+    --text-secondary: #5C534E;
+    /* Warm Charcoal */
     --text-tertiary: #5C534E;
-    
-    --border-color: #DCD2C4;    /* Warm Stone */
+
+    --border-color: #DCD2C4;
+    /* Warm Stone */
     --shadow-color: rgba(31, 26, 23, 0.1);
 
     /* Aliases used by the skills ledger */
@@ -48,11 +56,11 @@
     --text-muted: var(--text-secondary);
     --accent-secondary: var(--secondary-color);
     --font-mono: var(--font-code);
-    
+
     /* Typography */
     --font-primary: 'Poppins', sans-serif;
     --font-code: 'Fira Code', monospace;
-    
+
     --fs-xs: 0.75rem;
     --fs-sm: 0.875rem;
     --fs-base: 1rem;
@@ -63,7 +71,7 @@
     --fs-4xl: 2.25rem;
     --fs-5xl: 3rem;
     --fs-6xl: 3.75rem;
-    
+
     /* Spacing */
     --spacing-xs: 0.25rem;
     --spacing-sm: 0.5rem;
@@ -72,28 +80,28 @@
     --spacing-xl: 2rem;
     --spacing-2xl: 3rem;
     --spacing-3xl: 4rem;
-    
+
     /* Border Radius */
     --radius-sm: 0.25rem;
     --radius-md: 0.5rem;
     --radius-lg: 1rem;
     --radius-xl: 1.5rem;
     --radius-full: 9999px;
-    
+
     /* Transitions */
     --transition-fast: 0.15s ease;
     --transition-normal: 0.3s ease;
     --transition-slow: 0.5s ease;
-    
+
     /* Shadows */
     --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
     --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
     --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
     --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
-    
+
     /* Header */
     --header-height: 4rem;
-    
+
     /* Z-index */
     --z-tooltip: 10;
     --z-fixed: 100;
@@ -109,11 +117,11 @@
     --bg-primary: #1F1A17;
     --bg-secondary: #2A2420;
     --bg-tertiary: #352D28;
-    
+
     --text-primary: #F6F1EA;
     --text-secondary: #D9CFC3;
     --text-tertiary: #B5A99C;
-    
+
     --border-color: #4A403A;
     --shadow-color: rgba(0, 0, 0, 0.3);
 }
@@ -300,9 +308,17 @@ textarea {
     animation: bounce 1.4s infinite ease-in-out both;
 }
 
-.code-loader span:nth-child(1) { animation-delay: -0.32s; }
-.code-loader span:nth-child(2) { animation-delay: -0.16s; }
-.code-loader span:nth-child(3) { animation-delay: 0s; }
+.code-loader span:nth-child(1) {
+    animation-delay: -0.32s;
+}
+
+.code-loader span:nth-child(2) {
+    animation-delay: -0.16s;
+}
+
+.code-loader span:nth-child(3) {
+    animation-delay: 0s;
+}
 
 .loader-content p {
     margin-top: var(--spacing-md);
@@ -976,11 +992,19 @@ textarea {
     border: 1px solid var(--border-hairline);
 }
 
-[data-theme="dark"] .level-expert { background: rgba(141, 181, 150, 0.14); border-color: rgba(141, 181, 150, 0.35); }
-[data-theme="dark"] .level-advanced { background: rgba(246, 241, 234, 0.06); }
+[data-theme="dark"] .level-expert {
+    background: rgba(141, 181, 150, 0.14);
+    border-color: rgba(141, 181, 150, 0.35);
+}
+
+[data-theme="dark"] .level-advanced {
+    background: rgba(246, 241, 234, 0.06);
+}
 
 @media (max-width: 992px) {
-    .skills-columns { grid-template-columns: 1fr; }
+    .skills-columns {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* Tools Grid */
@@ -1070,6 +1094,12 @@ textarea {
     overflow: hidden;
     border: 1px solid var(--border-color);
     transition: all var(--transition-normal);
+    display: flex;
+    /* ADD THIS */
+    flex-direction: column;
+    /* ADD THIS */
+    height: 100%;
+    /* ADD THIS */
 }
 
 .project-card:hover {
@@ -1141,9 +1171,17 @@ textarea {
     opacity: 1;
 }
 
-.project-card:hover .project-link:nth-child(1) { transition-delay: 0.1s; }
-.project-card:hover .project-link:nth-child(2) { transition-delay: 0.2s; }
-.project-card:hover .project-link:nth-child(3) { transition-delay: 0.3s; }
+.project-card:hover .project-link:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.project-card:hover .project-link:nth-child(2) {
+    transition-delay: 0.2s;
+}
+
+.project-card:hover .project-link:nth-child(3) {
+    transition-delay: 0.3s;
+}
 
 .project-link:hover {
     background: var(--text-primary);
@@ -1152,6 +1190,12 @@ textarea {
 
 .project-content {
     padding: var(--spacing-lg);
+    display: flex;
+    /* ADD THIS */
+    flex-direction: column;
+    /* ADD THIS */
+    flex-grow: 1;
+    /* ADD THIS */
 }
 
 .project-category {
@@ -1185,6 +1229,7 @@ textarea {
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-sm);
+    margin-top: auto;
 }
 
 .tech-tag {
@@ -1636,8 +1681,8 @@ textarea {
     box-shadow: 0 0 0 4px rgba(200, 90, 50, 0.1);
 }
 
-.form-input:focus + i,
-.form-input:focus ~ i {
+.form-input:focus+i,
+.form-input:focus~i {
     color: var(--primary-color);
 }
 
@@ -1969,45 +2014,61 @@ textarea {
    16. Animations
    ======================================== */
 @keyframes bounce {
-    0%, 80%, 100% {
+
+    0%,
+    80%,
+    100% {
         transform: translateY(0);
     }
+
     40% {
         transform: translateY(-10px);
     }
 }
 
 @keyframes blink {
-    0%, 100% {
+
+    0%,
+    100% {
         opacity: 1;
     }
+
     50% {
         opacity: 0;
     }
 }
 
 @keyframes blob-animation {
-    0%, 100% {
+
+    0%,
+    100% {
         border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
     }
+
     50% {
         border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%;
     }
 }
 
 @keyframes float {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-20px);
     }
 }
 
 @keyframes scroll-bounce {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateX(-50%) translateY(0);
     }
+
     50% {
         transform: translateX(-50%) translateY(10px);
     }
@@ -2018,6 +2079,7 @@ textarea {
         opacity: 1;
         transform: translateX(-50%) translateY(0);
     }
+
     100% {
         opacity: 0;
         transform: translateX(-50%) translateY(15px);
@@ -2028,6 +2090,7 @@ textarea {
     from {
         opacity: 0;
     }
+
     to {
         opacity: 1;
     }
@@ -2038,6 +2101,7 @@ textarea {
         opacity: 0;
         transform: translateY(30px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -2049,6 +2113,7 @@ textarea {
         opacity: 0;
         transform: translateX(-30px);
     }
+
     to {
         opacity: 1;
         transform: translateX(0);
@@ -2060,6 +2125,7 @@ textarea {
         opacity: 0;
         transform: translateX(30px);
     }
+
     to {
         opacity: 1;
         transform: translateX(0);
@@ -2249,6 +2315,24 @@ textarea {
     /* Projects */
     .projects-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+    /* .projects-grid {
+        grid-template-columns: 1fr;
+    } */
+
+    .project-overlay {
+        opacity: 1;
+        background: linear-gradient(to top, rgba(31, 26, 23, 0.85) 0%, rgba(31, 26, 23, 0.2) 60%, transparent 100%);
+        align-items: flex-end;
+        padding-bottom: var(--spacing-md);
+    }
+
+    .project-link {
+        opacity: 1;
+        transform: translateY(0);
+        width: 40px;
+        height: 40px;
+        font-size: var(--fs-base);
     }
 
     /* Experience */
@@ -2500,6 +2584,7 @@ textarea {
 
 /* Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
@@ -2515,6 +2600,7 @@ textarea {
 
 /* Print Styles */
 @media print {
+
     .header,
     .hero-social,
     .hero-scroll,
